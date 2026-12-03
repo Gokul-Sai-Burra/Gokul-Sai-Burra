@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Gokul Sai 👋
 
-<!--
-**Gokul-Sai-Burra/Gokul-Sai-Burra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | B.Sc. Computers Graduate
 
-Here are some ideas to get you started:
+I'm interested in Data Analytics and using data to solve real-world business problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+- SQL
+- Python
+- Power BI
+- Advanced Excel
+- Data Cleaning
+- Data Visualization
+
+## 📊 My Projects
+
+### 1. Sales Data Analysis
+Analyzing sales trends, product performance and business insights using data.
+
+### 2. Pizza Sales Dashboard
+Analyzing pizza sales, best-selling products and customer ordering patterns using Power BI.
+
+### 3. Student Placement Analysis
+Exploring student placement data, academic performance and placement readiness.
+
+## 🎓 Education
+
+B.Sc. Computers – 2026
+
+## 📫 Connect With Me
+-Github:
+https://github.com/Gokul-Sai-Burra
+-linkedin:
+https://linkedin.com/in/burra-gokul-sai-b44579363
+-email:
+gsai26657@gmail.com
+
+
+
+
+
+
+
+- GitHub: https://github.com/Gokul-Sai-Burra
+- LinkedIn: https://linkedin.com/in/burra-gokul-sai-b44579363
+- Email: 2151937gokulsai@gmail.com
