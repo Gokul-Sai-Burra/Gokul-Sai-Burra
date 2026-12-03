@@ -29,12 +29,6 @@ Exploring student placement data, academic performance and placement readiness.
 B.Sc. Computers – 2026
 
 ## 📫 Connect With Me
--Github:
-https://github.com/Gokul-Sai-Burra
--linkedin:
-https://linkedin.com/in/burra-gokul-sai-b44579363
--email:
-gsai26657@gmail.com
 
 
 
